@@ -1,0 +1,38 @@
+{
+  "name": "minecraft-discord-bot",
+  "version": "1.0.0",
+  "description": "Minecraft Discord bot: live server status, player count, whitelist and RCON commands with role permissions, join/leave alerts and chat bridge for Java and Bedrock.",
+  "main": "index.js",
+  "license": "MIT",
+  "author": "ACLClouds (https://aclclouds.com)",
+  "private": true,
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "dry-run": "node -e \"process.env.DRY_RUN='1';require('./index.js')\"",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.28.1"
+  },
+  "keywords": [
+    "minecraft discord bot",
+    "minecraft server status",
+    "discord",
+    "minecraft",
+    "rcon",
+    "whitelist",
+    "bedrock",
+    "discord.js"
+  ],
+  "homepage": "https://github.com/ACL-Cloud/minecraft-discord-bot#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ACL-Cloud/minecraft-discord-bot.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ACL-Cloud/minecraft-discord-bot/issues"
+  }
+}

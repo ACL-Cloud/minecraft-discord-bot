@@ -1,0 +1,5 @@
+[2026-11-14 15:02:11:120 INFO] Starting Server
+[2026-11-14 15:02:13:402 INFO] Server started.
+[2026-11-14 15:03:02:001 INFO] Player connected: Bedrock Guy, xuid: 2535412345678901
+[2026-11-14 15:03:05:500 INFO] Player Spawned: Bedrock Guy xuid: 2535412345678901, pfid: abc123
+[2026-11-14 15:10:42:930 INFO] Player disconnected: Bedrock Guy, xuid: 2535412345678901, pfid: abc123

@@ -1,0 +1,12 @@
+# Copy to docker-compose.yml, fill .env, then: docker compose up -d
+services:
+  minecraft-discord-bot:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - ./data:/app/data
+      # Several servers: uncomment and create servers.json next to this file
+      # - ./servers.json:/app/servers.json:ro
+      # Chat from the game: mount the server logs read-only and set MC_LOG_FILE=/mc-logs/latest.log
+      # - /path/to/minecraft/logs:/mc-logs:ro

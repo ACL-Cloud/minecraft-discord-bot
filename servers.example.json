@@ -1,0 +1,35 @@
+{
+  "servers": [
+    {
+      "id": "survival",
+      "name": "Survival",
+      "edition": "java",
+      "host": "play.example.com",
+      "port": 25565,
+      "queryPort": 25565,
+      "rcon": { "host": "play.example.com", "port": 25575, "password": "${RCON_PASSWORD_SURVIVAL}" },
+      "logFile": "",
+      "channels": {
+        "status": "",
+        "events": "",
+        "chat": "",
+        "counter": ""
+      },
+      "permissions": {
+        "whitelist": [],
+        "console": [],
+        "link": []
+      },
+      "linkWhitelist": true,
+      "events": { "status": true, "joinLeave": true, "advancements": true, "chatToDiscord": true, "discordToMinecraft": true }
+    },
+    {
+      "id": "bedrock",
+      "name": "Bedrock",
+      "edition": "bedrock",
+      "host": "pe.example.com",
+      "port": 19132,
+      "channels": { "status": "", "events": "" }
+    }
+  ]
+}

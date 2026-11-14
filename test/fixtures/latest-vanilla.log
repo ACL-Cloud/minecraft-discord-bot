@@ -1,0 +1,12 @@
+[15:02:11] [Server thread/INFO]: Starting minecraft server version 1.21.4
+[15:02:19] [Server thread/INFO]: Done (7.912s)! For help, type "help"
+[15:03:02] [User Authenticator #1/INFO]: UUID of player Steve is 8667ba71-b85a-4004-af54-457a9734eed7
+[15:03:02] [Server thread/INFO]: Steve[/203.0.113.7:51234] logged in with entity id 112 at (8.5, 64.0, 8.5)
+[15:03:02] [Server thread/INFO]: Steve joined the game
+[15:03:10] [Server thread/INFO]: <Steve> hello everyone
+[15:03:15] [Server thread/INFO]: [Not Secure] <Steve> this is a test with <brackets>
+[15:04:01] [Server thread/INFO]: Steve has made the advancement [Stone Age]
+[15:04:30] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2034ms or 40 ticks behind
+[15:05:00] [Server thread/INFO]: Steve lost connection: Disconnected
+[15:05:00] [Server thread/INFO]: Steve left the game
+[15:06:00] [Server thread/INFO]: Stopping the server

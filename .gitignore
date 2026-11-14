@@ -1,0 +1,6 @@
+node_modules/
+.env
+servers.json
+data/
+*.log
+!test/fixtures/*.log
