@@ -1,12 +1,12 @@
-<p align="center"><a href="https://aclclouds.com/en/games/minecraft?utm_source=github&utm_medium=readme&utm_campaign=minecraft-discord-bot"><img src="https://raw.githubusercontent.com/ACL-Cloud/.github/main/profile/assets/aclclouds-logo.png" alt="ACLClouds" width="96"></a></p>
+<p align="center"><a href="https://aclclouds.com/en/games/minecraft"><img src="https://raw.githubusercontent.com/ACL-Cloud/.github/main/profile/assets/aclclouds-logo.png" alt="ACLClouds" width="96"></a></p>
 
 **English** · [Français](https://github.com/ACL-Cloud/bot-discord-minecraft) · [Español](https://github.com/ACL-Cloud/bot-discord-minecraft-espanol)
 
 # Minecraft Discord Bot: live server status, whitelist and RCON
 
-**Minecraft Discord Bot** is a free, open-source (MIT) Discord bot for Minecraft servers, written with discord.js v14 for Node.js. It posts a **Minecraft server status** panel that updates itself (online/offline, player count, player list, version, MOTD, ping), shows the player count in a voice channel name and in the bot status, announces joins, leaves and downtime, and lets your staff manage the **whitelist from Discord** through **RCON** with role permissions. It supports **Java and Bedrock** (including Geyser), several servers at once, and an optional chat bridge between Discord and the game. It needs only one dependency and runs in under 100 MB of RAM, so it fits on the [free Discord bot hosting of ACLClouds](https://aclclouds.com/en/bots?utm_source=github&utm_medium=readme&utm_campaign=minecraft-discord-bot).
+**Minecraft Discord Bot** is a free, open-source (MIT) Discord bot for Minecraft servers, written with discord.js v14 for Node.js. It posts a **Minecraft server status** panel that updates itself (online/offline, player count, player list, version, MOTD, ping), shows the player count in a voice channel name and in the bot status, announces joins, leaves and downtime, and lets your staff manage the **whitelist from Discord** through **RCON** with role permissions. It supports **Java and Bedrock** (including Geyser), several servers at once, and an optional chat bridge between Discord and the game. It needs only one dependency and runs in under 100 MB of RAM, so it fits on the [free Discord bot hosting of ACLClouds](https://aclclouds.com/en/bots).
 
-[![Host on ACLClouds](https://img.shields.io/badge/Host%20on-ACLClouds-2f6fde?style=for-the-badge)](https://aclclouds.com/en/games/minecraft?utm_source=github&utm_medium=readme&utm_campaign=minecraft-discord-bot)
+[![Host on ACLClouds](https://img.shields.io/badge/Host%20on-ACLClouds-2f6fde?style=for-the-badge)](https://aclclouds.com/en/games/minecraft)
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Node.js 20.12+](https://img.shields.io/badge/node-%3E%3D20.12-339933.svg)](https://nodejs.org/)
@@ -186,9 +186,9 @@ Player names are checked (3 to 16 letters, digits or `_`, with an optional `.` o
 
 ## Host the bot for free on ACLClouds
 
-[ACLClouds](https://aclclouds.com/en/bots?utm_source=github&utm_medium=readme&utm_campaign=minecraft-discord-bot) has a free Discord bot plan (315 MB RAM, 0.25 vCPU, renewed for free every 4 days, no credit card). This bot uses well under 100 MB, so it fits.
+[ACLClouds](https://aclclouds.com/en/bots) has a free Discord bot plan (315 MB RAM, 0.25 vCPU, renewed for free every 4 days, no credit card). This bot uses well under 100 MB, so it fits.
 
-1. Create an account on [aclclouds.com](https://aclclouds.com/en/bots?utm_source=github&utm_medium=readme&utm_campaign=minecraft-discord-bot).
+1. Create an account on [aclclouds.com](https://aclclouds.com/en/bots).
 2. In the client area, open **Discord bots** > **Create a bot**, pick the **Free offer**, the **Node.js** technology and a service name, then **Create for free**.
 3. Send the code: in **Deployments**, upload a .zip of this repository (without `node_modules`, `.env` and `data`), or connect your GitHub fork in **Settings** to deploy on every push.
 4. In **Startup**, paste the bot token in **Discord bot token** (stored encrypted as `DISCORD_TOKEN`). Leave the start command empty: the panel runs `npm start`. Add the other variables (`MC_HOST`, `RCON_PASSWORD`, `GUILD_ID`...) under **Environment variables**.
@@ -200,7 +200,7 @@ The bot and a Minecraft server hosted elsewhere are on different machines: use R
 
 ## Host your Minecraft server on ACLClouds
 
-Need the Minecraft server itself? [ACLClouds Minecraft hosting](https://aclclouds.com/en/games/minecraft?utm_source=github&utm_medium=readme&utm_campaign=minecraft-discord-bot) runs Java and Bedrock servers 24/7 with Paper, Spigot, Purpur, Forge, Fabric and NeoForge, anti-DDoS protection, backups and a web panel. Plans start at 8 GB of RAM.
+Need the Minecraft server itself? [ACLClouds Minecraft hosting](https://aclclouds.com/en/games/minecraft) runs Java and Bedrock servers 24/7 with Paper, Spigot, Purpur, Forge, Fabric and NeoForge, anti-DDoS protection, backups and a web panel. Plans start at 8 GB of RAM.
 
 To connect this bot to a server hosted on ACLClouds:
 
@@ -210,7 +210,7 @@ To connect this bot to a server hosted on ACLClouds:
 4. In the bot settings: `MC_HOST=<server address>`, `RCON_HOST=<server IP>`, `RCON_PORT=<the new port>`, `RCON_PASSWORD=<the password>`, `MC_QUERY_PORT=<the game port>`.
 5. Run `/status`: the source of the player list shows in the dry run (`players from rcon` or `query`).
 
-[![Host on ACLClouds](https://img.shields.io/badge/Host%20on-ACLClouds-2f6fde?style=for-the-badge)](https://aclclouds.com/en/games/minecraft?utm_source=github&utm_medium=readme&utm_campaign=minecraft-discord-bot)
+[![Host on ACLClouds](https://img.shields.io/badge/Host%20on-ACLClouds-2f6fde?style=for-the-badge)](https://aclclouds.com/en/games/minecraft)
 
 ## Run it with Docker or on a VPS
 
@@ -248,7 +248,7 @@ sudo systemctl daemon-reload && sudo systemctl enable --now minecraft-discord-bo
 journalctl -u minecraft-discord-bot -f
 ```
 
-On the same VPS as the Minecraft server, set `RCON_HOST=127.0.0.1` and `MC_LOG_FILE=/path/to/server/logs/latest.log` (the `User=` must be able to read it) to get the full chat bridge. A [VPS from ACLClouds](https://aclclouds.com/en/vps?utm_source=github&utm_medium=readme&utm_campaign=minecraft-discord-bot) can run both.
+On the same VPS as the Minecraft server, set `RCON_HOST=127.0.0.1` and `MC_LOG_FILE=/path/to/server/logs/latest.log` (the `User=` must be able to read it) to get the full chat bridge. A [VPS from ACLClouds](https://aclclouds.com/en/vps) can run both.
 
 ## Several servers (servers.json)
 
@@ -381,4 +381,4 @@ Issues and pull requests are welcome.
 
 ## License
 
-[MIT](LICENSE), by [ACLClouds](https://aclclouds.com/en/?utm_source=github&utm_medium=readme&utm_campaign=minecraft-discord-bot). Minecraft is a trademark of Mojang AB; this project is not affiliated with Mojang or Microsoft.
+[MIT](LICENSE), by [ACLClouds](https://aclclouds.com/en/). Minecraft is a trademark of Mojang AB; this project is not affiliated with Mojang or Microsoft.
