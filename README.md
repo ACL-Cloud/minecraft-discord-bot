@@ -50,6 +50,7 @@
 - [Security](#security)
 - [FAQ](#faq)
 - [Development and tests](#development-and-tests)
+- [Related](#related)
 - [License](#license)
 
 ## Quick start
@@ -378,6 +379,11 @@ src/locales/              en.json, fr.json, es.json
 ```
 
 Issues and pull requests are welcome.
+
+## Related
+
+- [discord-ticket-bot](https://github.com/ACL-Cloud/discord-ticket-bot): a support ticket bot with buttons, forms and transcripts
+- [discord-ai-chatbot](https://github.com/ACL-Cloud/discord-ai-chatbot): an AI chatbot for your Discord server with OpenAI, Anthropic, Gemini or a local Ollama model
 
 ## License
 
